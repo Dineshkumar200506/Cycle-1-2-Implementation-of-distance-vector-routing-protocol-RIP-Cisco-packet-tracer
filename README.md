@@ -1,6 +1,5 @@
 # Cycle-1-2-Implementation-of-distance-vector-routing-protocol-RIP-Cisco-packet-tracer
-# 🧪 EXPT.NO: 2  
-📅 DATE: *(Insert Date)*
+# 🧪 EXPT.NO: 2 
 
 ## 📌 TITLE  
 **Implementation of Distance Vector Routing Protocol (RIP)**
@@ -127,7 +126,11 @@ R 192.168.4.0 [120/1] via 192.168.2.2, FastEthernet0/1
 ### Expected output on Router1:
 ```
 R 192.168.1.0 [120/1] via 192.168.2.1, FastEthernet0/0
+<img width="663" height="654" alt="image" src="https://github.com/user-attachments/assets/42400d32-2eb1-4a15-9ea8-6ccfee2e11f5" />
+
 R 192.168.2.0 [120/1] via 192.168.2.1, FastEthernet0/0
+<img width="628" height="629" alt="image" src="https://github.com/user-attachments/assets/eb6edeb4-16c7-4d27-a75a-faddf67fa562" />
+
 ```
 ---
 <img width="864" height="839" alt="image" src="https://github.com/user-attachments/assets/d9170e29-0377-4661-83a4-7c3df139bfb4" />
@@ -136,12 +139,15 @@ R 192.168.2.0 [120/1] via 192.168.2.1, FastEthernet0/0
 Example: Ping from PC0 to PC3
 C:\> ping 192.168.3.2
 ### Expected result: Successful replies from PC3.
+<img width="487" height="294" alt="image" src="https://github.com/user-attachments/assets/d208e416-13a2-4cae-8971-edfaea3f31f8" />
+
 
 ### Repeat similar tests between other PCs (e.g., PC2 to PC5).
 
 ## 📤 OUTPUT
 ---
-<img width="972" height="487" alt="image" src="https://github.com/user-attachments/assets/dbb66617-e002-49e9-aba7-4051c2831995" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/5ec47f8f-73bd-4029-b975-9589049d875a" />
+
 
 ## 📝 RESULT
 Thus, the computers in multiple networks using Distance Vector Routing Protocol are successfully connected and the connectivity between them is verified.
